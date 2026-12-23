@@ -6132,3 +6132,59 @@ body:is(.sa-reference-home,.sa-inner-page,.sa-unified-checkout,.sa-unified-shell
     transform:translateX(-105px)!important;
   }
 }
+
+
+/* CONTACT FORM: keep native controls readable and consistent with the
+   authored black-and-white palette, regardless of browser color mode. */
+.sa-inner-page .sa-contact-form .sa-field input,
+.sa-inner-page .sa-contact-form .sa-field select,
+.sa-inner-page .sa-contact-form .sa-field textarea {
+  color-scheme: light !important;
+  color: #171715 !important;
+  background-color: #f6f5f0 !important;
+  -webkit-text-fill-color: #171715 !important;
+  border: 1px solid #c8c6be !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.sa-inner-page .sa-contact-form .sa-field input,
+.sa-inner-page .sa-contact-form .sa-field select {
+  min-height: 50px;
+  padding: 12px 14px !important;
+}
+
+.sa-inner-page .sa-contact-form .sa-field textarea {
+  min-height: 135px;
+  padding: 14px !important;
+}
+
+.sa-inner-page .sa-contact-form .sa-field select {
+  appearance: auto;
+  -webkit-appearance: menulist;
+  cursor: pointer;
+}
+
+.sa-inner-page .sa-contact-form .sa-field select option {
+  color: #171715 !important;
+  background-color: #f6f5f0 !important;
+}
+
+.sa-inner-page .sa-contact-form .sa-field input:focus,
+.sa-inner-page .sa-contact-form .sa-field select:focus,
+.sa-inner-page .sa-contact-form .sa-field textarea:focus {
+  border-color: #171715 !important;
+  outline: 2px solid rgba(23, 23, 21, .14) !important;
+  outline-offset: 1px;
+}
+
+/* Override Chromium's blue autofill tint without changing entered values. */
+.sa-inner-page .sa-contact-form .sa-field input:-webkit-autofill,
+.sa-inner-page .sa-contact-form .sa-field input:-webkit-autofill:hover,
+.sa-inner-page .sa-contact-form .sa-field input:-webkit-autofill:focus,
+.sa-inner-page .sa-contact-form .sa-field textarea:-webkit-autofill {
+  -webkit-text-fill-color: #171715 !important;
+  -webkit-box-shadow: 0 0 0 1000px #f6f5f0 inset !important;
+  box-shadow: 0 0 0 1000px #f6f5f0 inset !important;
+  caret-color: #171715;
+}
